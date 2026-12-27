@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adapterintent"
+version = "0.1.0"
+description = "Plan, verify and compile LoRA intent through real PEFT on metadata-only architectures"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "AdapterIntent contributors" }]
+keywords = ["lora", "peft", "fine-tuning", "configuration", "verification"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch==2.9.1",
+  "transformers==5.3.0",
+  "peft==0.21.3",
+]
+
+[project.scripts]
+adapterintent = "adapterintent.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.8",
+  "build==1.6.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+  "live: exercises real PEFT/Transformers on meta-device models or the isolated historical environment",
+]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".runtime", ".venv", "dist", "build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]

@@ -1,0 +1,161 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "exactly 160 configurations across 4 architecture families, >=40 scoped expressions and >=40 rank/alpha overlap cases",
+      "id": "S1",
+      "observed": {
+        "configurations": 160,
+        "families": 4,
+        "families_present": [
+          "llama",
+          "mistral",
+          "qwen2",
+          "qwen3_moe"
+        ],
+        "meta_only_all": true,
+        "peft_errors": 0,
+        "processed": 160,
+        "rank_alpha_overlap_cases": 44,
+        "scoped_expressions": 80
+      },
+      "passed": true,
+      "threshold": "configurations == 160; processed == 160; families == 4; scoped_expressions >= 40; rank_alpha_overlap_cases >= 40; peft_errors == 0; metadata-only"
+    },
+    {
+      "description": "reproduce PEFT #3818 scaling change with PEFT 0.21.0 and #4328 2-to-6 targeting expansion with PEFT 0.21.3 + Transformers 5.3.0",
+      "id": "S2",
+      "observed": {
+        "metadata_only": true,
+        "peft_0210_version": "0.21.0",
+        "peft_main_version": "0.21.3",
+        "reproduced_3818": true,
+        "reproduced_4328": true,
+        "requested": 2,
+        "resolved": 6,
+        "scaling_after": 8.0,
+        "scaling_before": 1.0,
+        "transformers_main_version": "5.3.0"
+      },
+      "passed": true,
+      "threshold": "peft_0210_version == 0.21.0; peft_main_version == 0.21.3; transformers_main_version == 5.3.0; scaling_before == 1; scaling_after == 8; requested == 2; resolved == 6; metadata-only"
+    },
+    {
+      "description": "match PEFT observed target paths, ranks and computed scales on all 80 unambiguous control configurations",
+      "id": "S3",
+      "observed": {
+        "exact_matches": 80,
+        "field_matches": {
+          "all_fields": 80,
+          "alphas": 80,
+          "ranks": 80,
+          "scales": 80,
+          "target_paths": 80,
+          "trainable_params": 80
+        },
+        "meta_only_all": true,
+        "mismatch_count": 0,
+        "total": 80
+      },
+      "passed": true,
+      "threshold": "total == 80; exact_matches == 80; mismatch_count == 0; metadata-only"
+    },
+    {
+      "description": "detect all 40 seeded scope/overlap defects with zero false positives on the 80 clean controls",
+      "id": "S4",
+      "observed": {
+        "by_kind": {
+          "pattern_overlap": {
+            "detected": 16,
+            "seeded": 16
+          },
+          "scope_dropped": {
+            "detected": 12,
+            "seeded": 12
+          },
+          "scope_unmatched": {
+            "detected": 12,
+            "seeded": 12
+          }
+        },
+        "clean_controls": 80,
+        "detected": 40,
+        "false_positives": 0,
+        "meta_only_all": true,
+        "seeded_defects": 40
+      },
+      "passed": true,
+      "threshold": "seeded_defects == 40; detected == 40; clean_controls == 80; false_positives == 0; metadata-only"
+    },
+    {
+      "description": "compile 40 supported configurations whose intended manifests stay identical after 3 save/reload cycles and 10 pattern-order permutations each",
+      "id": "S5",
+      "observed": {
+        "compiled_configs": 40,
+        "manifest_comparisons": 1160,
+        "manifest_mismatches": 0,
+        "meta_only_all": true,
+        "pattern_order_permutations_per_config": 10,
+        "reload_cycles_per_config": 3,
+        "stable_configs": 40
+      },
+      "passed": true,
+      "threshold": "compiled_configs == 40; stable_configs == 40; manifest_mismatches == 0; reload cycles == 3; pattern-order permutations == 10; metadata-only"
+    }
+  ],
+  "environment": {
+    "peft_version": "0.21.3",
+    "python_version": "3.12",
+    "torch_version": "2.9.1+cpu",
+    "transformers_version": "5.3.0"
+  },
+  "gate_passed": true,
+  "generated_by": "experiments/check_gate.py",
+  "kill_criteria": [
+    {
+      "description": "either historical mechanism cannot be exercised metadata-only",
+      "id": "KILL-1",
+      "observed": {
+        "historical_metadata_only": true,
+        "issue_3818_metadata_only": true,
+        "issue_3818_reproduced": true,
+        "issue_4328_metadata_only": true,
+        "issue_4328_reproduced": true
+      },
+      "triggered": false
+    },
+    {
+      "description": "any clean control produces an incorrect manifest",
+      "id": "KILL-2",
+      "observed": {
+        "clean_control_false_positives": 0,
+        "clean_controls": 80,
+        "oracle_all_fields_matches": 80,
+        "oracle_exact_matches": 80,
+        "oracle_mismatches": 0,
+        "oracle_total": 80
+      },
+      "triggered": false
+    },
+    {
+      "description": "any generated config silently changes intended layer selection/scale",
+      "id": "KILL-3",
+      "observed": {
+        "compiled_configs": 40,
+        "manifest_mismatches": 0,
+        "mismatch_details_sample": [],
+        "stable_configs": 40
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "reports": {
+    "coverage": "reports/coverage.json",
+    "historical": "reports/historical.json",
+    "matrix": "reports/matrix.json",
+    "mutations": "reports/mutations.json",
+    "oracle": "reports/oracle.json",
+    "roundtrip": "reports/roundtrip.json"
+  }
+}

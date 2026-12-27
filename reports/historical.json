@@ -1,0 +1,83 @@
+{
+  "both_reproduced": true,
+  "generated_by": "experiments/run_historical.py",
+  "issue_3818": {
+    "files_written": [
+      "adapter_config.json"
+    ],
+    "issue": "PEFT #3818",
+    "metadata_only": true,
+    "peft_version": "0.21.0",
+    "rank_after_layer0": 16,
+    "rank_before_layer0": 4,
+    "ranks_after": {
+      "layers.0.q": 16,
+      "layers.1.q": 4
+    },
+    "ranks_before": {
+      "layers.0.q": 4,
+      "layers.1.q": 4
+    },
+    "reloaded_alpha_pattern_key_order": [
+      "layers.0.q",
+      "q"
+    ],
+    "reproduced": true,
+    "saved_alpha_pattern_key_order": [
+      "layers.0.q",
+      "q"
+    ],
+    "scaling_after": 8.0,
+    "scaling_before": 1.0,
+    "scalings_after": {
+      "layers.0.q": 8.0,
+      "layers.1.q": 1.0
+    },
+    "scalings_before": {
+      "layers.0.q": 1.0,
+      "layers.1.q": 1.0
+    },
+    "torch_version": "2.9.1+cpu",
+    "transformers_version": "5.3.0"
+  },
+  "issue_4328": {
+    "config_target_modules_after_get_peft_model": [
+      "q_proj",
+      "v_proj"
+    ],
+    "issue": "PEFT #4328",
+    "metadata_only": true,
+    "pattern": "model\\.layers\\.1\\.self_attn\\.(q_proj|v_proj)",
+    "peft_version": "0.21.3",
+    "reproduced": true,
+    "requested": 2,
+    "requested_paths": [
+      "model.layers.1.self_attn.q_proj",
+      "model.layers.1.self_attn.v_proj"
+    ],
+    "resolved": 6,
+    "resolved_paths": [
+      "model.layers.0.self_attn.q_proj",
+      "model.layers.0.self_attn.v_proj",
+      "model.layers.1.self_attn.q_proj",
+      "model.layers.1.self_attn.v_proj",
+      "model.layers.2.self_attn.q_proj",
+      "model.layers.2.self_attn.v_proj"
+    ],
+    "torch_version": "2.9.1+cpu",
+    "transformers_version": "5.3.0",
+    "warnings": []
+  },
+  "metadata_only": true,
+  "peft_0210_version": "0.21.0",
+  "peft_main_version": "0.21.3",
+  "python_version": "3.12",
+  "reproduced_3818": true,
+  "reproduced_4328": true,
+  "requested": 2,
+  "resolved": 6,
+  "scaling_after": 8.0,
+  "scaling_before": 1.0,
+  "torch_main_version": "2.9.1+cpu",
+  "transformers_main_version": "5.3.0"
+}

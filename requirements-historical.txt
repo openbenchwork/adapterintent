@@ -1,0 +1,5 @@
+# Isolated environment for the PEFT #3818 historical reproduction.
+# Install torch from the CPU index first; see experiments/setup_historical_env.sh.
+torch==2.9.1
+transformers==5.3.0
+peft==0.21.0

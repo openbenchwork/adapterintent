@@ -1,0 +1,31 @@
+{
+  "compiled_configs": 40,
+  "generated_by": "experiments/run_roundtrip.py",
+  "manifest_comparisons": 1160,
+  "manifest_mismatches": 0,
+  "meta_only_all": true,
+  "mismatch_details": [],
+  "pattern_order_permutations_per_config": 10,
+  "per_family": {
+    "llama": {
+      "stable": 10,
+      "total": 10
+    },
+    "mistral": {
+      "stable": 10,
+      "total": 10
+    },
+    "qwen2": {
+      "stable": 10,
+      "total": 10
+    },
+    "qwen3_moe": {
+      "stable": 10,
+      "total": 10
+    }
+  },
+  "permutation_manifest_comparisons": 800,
+  "reload_cycles_per_config": 3,
+  "reload_manifest_comparisons": 240,
+  "stable_configs": 40
+}

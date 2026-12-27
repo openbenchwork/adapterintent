@@ -1,0 +1,43 @@
+{
+  "by_kind": {
+    "pattern_overlap": {
+      "detected": 16,
+      "seeded": 16
+    },
+    "scope_dropped": {
+      "detected": 12,
+      "seeded": 12
+    },
+    "scope_unmatched": {
+      "detected": 12,
+      "seeded": 12
+    }
+  },
+  "clean_controls": 80,
+  "detected": 40,
+  "false_positive_cases": [],
+  "false_positives": 0,
+  "generated_by": "experiments/run_mutations.py",
+  "meta_only_all": true,
+  "missed": [],
+  "missed_count": 0,
+  "per_family": {
+    "llama": {
+      "detected": 10,
+      "seeded": 10
+    },
+    "mistral": {
+      "detected": 10,
+      "seeded": 10
+    },
+    "qwen2": {
+      "detected": 10,
+      "seeded": 10
+    },
+    "qwen3_moe": {
+      "detected": 10,
+      "seeded": 10
+    }
+  },
+  "seeded_defects": 40
+}

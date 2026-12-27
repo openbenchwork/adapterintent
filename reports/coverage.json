@@ -1,0 +1,29 @@
+{
+  "configurations": 160,
+  "errors": [],
+  "families": 4,
+  "families_present": [
+    "llama",
+    "mistral",
+    "qwen2",
+    "qwen3_moe"
+  ],
+  "generated_by": "experiments/run_matrix.py",
+  "meta_only_all": true,
+  "peft_errors": 0,
+  "per_family": {
+    "llama": 40,
+    "mistral": 40,
+    "qwen2": 40,
+    "qwen3_moe": 40
+  },
+  "processed": 160,
+  "rank_alpha_overlap_cases": 44,
+  "scoped_expressions": 80,
+  "subsets": {
+    "compile": 40,
+    "control": 80,
+    "defect": 40
+  },
+  "unique_ids": 160
+}

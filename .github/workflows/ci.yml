@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-unit:
+    name: Offline unit tests and lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync pinned environment
+        run: uv sync --frozen
+      - name: Lint
+        run: uv run --frozen ruff check .
+      - name: Unit tests (excluding live PEFT tests)
+        run: uv run --frozen pytest -m "not live" -q
+      - name: Validate checked-in gate artifact
+        run: uv run --frozen python experiments/check_gate.py --no-refresh > /dev/null
+      - name: Build package
+        run: uv build
+
+  live:
+    name: Live PEFT live tests and full gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Sync pinned environment
+        run: uv sync --frozen
+      - name: Create isolated PEFT 0.21.0 historical environment
+        run: bash experiments/setup_historical_env.sh
+      - name: Full pre-registered gate (real runs, writes reports/gate.json)
+        run: uv run --frozen python experiments/check_gate.py
+      - name: All tests (unit + live)
+        run: uv run --frozen pytest -q
+      - name: Verify checked-in reports match fresh deterministic runs
+        run: git diff --exit-code -- reports/

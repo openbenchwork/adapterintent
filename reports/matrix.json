@@ -1,0 +1,2378 @@
+{
+  "cases": [
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-00",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-01",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-02",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-03",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-04",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-05",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-06",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-07",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 9,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-08",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 2,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-09",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-10",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-11",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-12",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-13",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-14",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 11,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-15",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-16",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-17",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-18",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-control-19",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 16,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "family": "llama",
+      "id": "llama-defect-00",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_alpha_pattern"
+      ],
+      "family": "llama",
+      "id": "llama-defect-01",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "family": "llama",
+      "id": "llama-defect-02",
+      "issue_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern",
+        "overlapping_alpha_pattern"
+      ],
+      "family": "llama",
+      "id": "llama-defect-03",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "llama",
+      "id": "llama-defect-04",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "llama",
+      "id": "llama-defect-05",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "llama",
+      "id": "llama-defect-06",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_target"
+      ],
+      "family": "llama",
+      "id": "llama-defect-07",
+      "issue_codes": [
+        "unmatched_target"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_target"
+      ],
+      "family": "llama",
+      "id": "llama-defect-08",
+      "issue_codes": [
+        "unmatched_target"
+      ],
+      "meta_only": true,
+      "observed_targets": 1,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_pattern"
+      ],
+      "family": "llama",
+      "id": "llama-defect-09",
+      "issue_codes": [
+        "unmatched_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-00",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-01",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-02",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-03",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-04",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-05",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-06",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-07",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-08",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 7,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "llama",
+      "id": "llama-compile-09",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-00",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-01",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-02",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-03",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-04",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-05",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-06",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-07",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 9,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-08",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 2,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-09",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-10",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-11",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-12",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-13",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-14",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 11,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-15",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-16",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-17",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-18",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-control-19",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 16,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-00",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_alpha_pattern"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-01",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-02",
+      "issue_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern",
+        "overlapping_alpha_pattern"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-03",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-04",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-05",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-06",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_target"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-07",
+      "issue_codes": [
+        "unmatched_target"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_target"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-08",
+      "issue_codes": [
+        "unmatched_target"
+      ],
+      "meta_only": true,
+      "observed_targets": 1,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_pattern"
+      ],
+      "family": "qwen2",
+      "id": "qwen2-defect-09",
+      "issue_codes": [
+        "unmatched_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-00",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-01",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-02",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-03",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-04",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-05",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-06",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-07",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-08",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 7,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen2",
+      "id": "qwen2-compile-09",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-00",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-01",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-02",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-03",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-04",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-05",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-06",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-07",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 9,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-08",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 2,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-09",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-10",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-11",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-12",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-13",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-14",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 11,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-15",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-16",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-17",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-18",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-control-19",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 16,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-00",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_alpha_pattern"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-01",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-02",
+      "issue_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern",
+        "overlapping_alpha_pattern"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-03",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-04",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-05",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-06",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_target"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-07",
+      "issue_codes": [
+        "unmatched_target"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_target"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-08",
+      "issue_codes": [
+        "unmatched_target"
+      ],
+      "meta_only": true,
+      "observed_targets": 1,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_pattern"
+      ],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-defect-09",
+      "issue_codes": [
+        "unmatched_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-00",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-01",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-02",
+      "issue_codes": [
+        "dropped_scope",
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-03",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-04",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-05",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-06",
+      "issue_codes": [
+        "dropped_scope",
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-07",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-08",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 7,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "qwen3_moe",
+      "id": "qwen3_moe-compile-09",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-00",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-01",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-02",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-03",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-04",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-05",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-06",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-07",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 9,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-08",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 2,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-09",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-10",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-11",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-12",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-13",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-14",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 11,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-15",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-16",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-17",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-18",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-control-19",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 16,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "control"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-00",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_alpha_pattern"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-01",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-02",
+      "issue_codes": [
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "pattern_overlap",
+      "error": null,
+      "expected_codes": [
+        "overlapping_rank_pattern",
+        "overlapping_alpha_pattern"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-03",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-04",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-05",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_dropped",
+      "error": null,
+      "expected_codes": [
+        "dropped_scope"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-06",
+      "issue_codes": [
+        "dropped_scope"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_target"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-07",
+      "issue_codes": [
+        "unmatched_target"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_target"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-08",
+      "issue_codes": [
+        "unmatched_target"
+      ],
+      "meta_only": true,
+      "observed_targets": 1,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": "scope_unmatched",
+      "error": null,
+      "expected_codes": [
+        "unmatched_pattern"
+      ],
+      "family": "mistral",
+      "id": "mistral-defect-09",
+      "issue_codes": [
+        "unmatched_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "defect"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-00",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-01",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 12,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-02",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-03",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": false,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-04",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 6,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-05",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-06",
+      "issue_codes": [
+        "manifest_mismatch",
+        "overlapping_alpha_pattern",
+        "overlapping_rank_pattern"
+      ],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": true,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-07",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 4,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-08",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 7,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": true,
+      "subset": "compile"
+    },
+    {
+      "defect_kind": null,
+      "error": null,
+      "expected_codes": [],
+      "family": "mistral",
+      "id": "mistral-compile-09",
+      "issue_codes": [],
+      "meta_only": true,
+      "observed_targets": 8,
+      "rank_alpha_overlap_case": false,
+      "scoped_expression": false,
+      "subset": "compile"
+    }
+  ]
+}
